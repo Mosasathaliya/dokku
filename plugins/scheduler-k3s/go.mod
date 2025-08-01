@@ -1,6 +1,6 @@
 module github.com/dokku/dokku/plugins/scheduler-k3s
 
-go 1.23.0
+go 1.24.0
 
 require (
 	github.com/cert-manager/cert-manager v1.15.4
@@ -19,7 +19,7 @@ require (
 	github.com/kedacore/keda/v2 v2.13.0
 	github.com/ryanuber/columnize v2.1.2+incompatible
 	github.com/spf13/pflag v1.0.6
-	github.com/traefik/traefik/v2 v2.11.24
+	github.com/traefik/traefik/v2 v2.11.28
 	golang.org/x/sync v0.14.0
 	gopkg.in/yaml.v3 v3.0.1
 	helm.sh/helm/v3 v3.14.2
